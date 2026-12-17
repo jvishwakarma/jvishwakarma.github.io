@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Account Opening — Case Study · Jagdish Vishwakarma</title>
+<meta name="description" content="Redesigning business account opening so owners can start on a phone, see honest progress and know what happens after they submit.">
+<meta property="og:title" content="Digital Account Opening — Case Study · Jagdish Vishwakarma">
+<meta property="og:description" content="Redesigning business account opening so owners can start on a phone, see honest progress and know what happens after they submit.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D4ED8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='26' fill='white' text-anchor='middle'%3EJV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0B}
+*{box-sizing:border-box}
+a{color:#8FB0FF}a:hover{color:#C2D3FF}
+a:focus-visible{outline:2px solid #6E95FF;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion: reduce){.rise{animation:none}}
+.phone{width:100%;max-width:260px;display:block;border:6px solid #26262B;border-radius:34px;background:#FFFFFF;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:clamp(12px,3vw,36px);flex-wrap:wrap}
+.phones figure{margin:0;flex:0 1 260px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.phones figcaption{font-size:13px;line-height:1.5;text-align:center;max-width:240px}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:64px 48px}
+.pair{margin:0;display:flex;flex-direction:column;gap:18px}
+.pair .stage{position:relative;padding:0 13% 15% 0}
+.pair .screen{border-radius:10px}
+.pair .phone{position:absolute;right:0;bottom:0;width:27%;max-width:none;aspect-ratio:390/844;object-fit:cover;object-position:top;border-width:4px;border-radius:22px}
+.pair figcaption{display:flex;flex-direction:column;gap:4px;font-size:15px;line-height:1.6;color:#52525B}
+.pair figcaption strong{font-size:17px;font-weight:600;color:#0A0A0B}
+.screen{width:100%;display:block;border:1px solid #D8D8DE;border-radius:14px;box-shadow:0 20px 50px rgba(10,10,11,.12)}
+</style>
+</head>
+<body>
+<div style="font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif; background: #0A0A0B; color: #F5F5F4; overflow-x: clip">
+
+  <header style="position: sticky; top: 0; z-index: 50; background: rgba(10,10,11,0.82); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid rgba(255,255,255,0.06)">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+      <a href="./" style="display: flex; align-items: center; gap: 10px; color: #D4D4D8; text-decoration: none; font-size: 14px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
+        All work
+      </a>
+      <a href="./" aria-label="Home" style="width: 40px; height: 40px; border-radius: 12px; background: #1D4ED8; color: #FFFFFF; text-decoration: none; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px">JV</a>
+      <a href="hrar.html" style="display: flex; align-items: center; gap: 10px; color: #D4D4D8; text-decoration: none; font-size: 14px">Next: HRAR
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section style="position: relative">
+    <div aria-hidden="true" style="position: absolute; top: -160px; right: -200px; width: 900px; height: 700px; border-radius: 50%; background: radial-gradient(closest-side, rgba(29,78,216,0.28), rgba(29,78,216,0) 70%); pointer-events: none"></div>
+    <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 24px 56px; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-end; justify-content: space-between">
+      <div style="flex: 1 1 560px; display: flex; flex-direction: column; gap: 26px">
+        <span class="rise" style="display: flex; flex-wrap: wrap; gap: 8px">
+          <span style="font-size: 12px; font-weight: 600; color: #FFFFFF; background: #1D4ED8; border-radius: 999px; padding: 6px 14px">Case study 05</span>
+          <span style="font-size: 12px; color: #D4D4D8; border: 1px solid #2E2E34; border-radius: 999px; padding: 6px 14px">Mobile &amp; web · Onboarding · 2026</span>
+        </span>
+        <h1 class="rise" style="animation-delay: .08s; margin: 0; font-size: clamp(48px, 8vw, 112px); line-height: 0.98; font-weight: 700; letter-spacing: -0.045em">Digital Account <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #8FB0FF">Opening</span></h1>
+        <p class="rise" style="animation-delay: .16s; margin: 0; max-width: 620px; font-size: 20px; line-height: 1.6; color: #A1A1AA">A new end-to-end journey for opening a business bank account: less asked up front, honest progress, and a wait after submitting that feels looked after.</p>
+      </div>
+      <aside class="rise" style="animation-delay: .24s; flex: 0 1 400px; background: #0A1430; border: 1px solid #1B2A4E; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #8FB0FF">THE CHALLENGE</span>
+        <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #E4E4E7">The existing designs did hard things well, like reading company data from the trade licence. But people met about 20 questions and a wall of consents before seeing any progress, phone users were told to switch to a laptop, and the wait after submitting was left unexplained.</p>
+      </aside>
+    </div>
+
+    <div class="rise" style="animation-delay: .3s; position: relative; max-width: 1240px; margin: 0 auto; padding: 0 24px">
+      <div style="margin: 0; background: linear-gradient(160deg, #13235A 0%, #0B1638 100%); border: 1px solid #1B2A4E; border-radius: 28px; padding: clamp(28px, 5vw, 64px) clamp(16px, 4vw, 56px)">
+        <div class="phones">
+          <figure><img class="phone" src="assets/dao/m-upload.png" alt="Upload your trade license screen, step 3 of 12" loading="eager"><figcaption style="color: #C2D3FF">The trade licence fills in most company details</figcaption></figure>
+          <figure><img class="phone" src="assets/dao/m-people.png" alt="People in the business: verified, waiting and to do"><figcaption style="color: #C2D3FF">ID check links go out as soon as the list is confirmed</figcaption></figure>
+          <figure><img class="phone" src="assets/dao/m-tracker.png" alt="Application tracker with one thing that needs the customer"><figcaption style="color: #C2D3FF">After submitting: one thing needs you, and by when</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meta -->
+  <section>
+    <dl style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 28px">
+      <div style="border-top: 1px solid #26262B; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 12px; letter-spacing: 0.14em; color: #8B8B93">ROLE</dt><dd style="margin: 0; font-size: 16px">Lead Product Designer</dd></div>
+      <div style="border-top: 1px solid #26262B; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 12px; letter-spacing: 0.14em; color: #8B8B93">SCOPE</dt><dd style="margin: 0; font-size: 16px">12 stages, 39 screens, 4 emails</dd></div>
+      <div style="border-top: 1px solid #26262B; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 12px; letter-spacing: 0.14em; color: #8B8B93">PLATFORM</dt><dd style="margin: 0; font-size: 16px">Mobile and desktop web</dd></div>
+      <div style="border-top: 1px solid #26262B; padding-top: 18px; display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 12px; letter-spacing: 0.14em; color: #8B8B93">STATUS</dt><dd style="margin: 0; font-size: 16px">Design proposal, 2026</dd></div>
+    </dl>
+  </section>
+
+  <!-- Overview -->
+  <section>
+    <div style="max-width: 1240px; margin: 0 auto; padding: 24px 24px 120px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 64px">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #8FB0FF">THE PROBLEM</span>
+        <h2 style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.06; font-weight: 700; letter-spacing: -0.03em">Where people <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #8FB0FF">lost momentum</span></h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #A1A1AA">I reviewed the onboarding journey across fourteen modules, from eligibility to the emails sent after submission. Four things stood out:</p>
+        <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 10px">
+          <li style="background: #111114; border: 1px solid #222228; border-radius: 14px; padding: 16px; font-size: 15px; line-height: 1.5; color: #D4D4D8">Too much asked before any sign of progress</li>
+          <li style="background: #111114; border: 1px solid #222228; border-radius: 14px; padding: 16px; font-size: 15px; line-height: 1.5; color: #D4D4D8">Progress and consent screens that sent mixed signals</li>
+          <li style="background: #111114; border: 1px solid #222228; border-radius: 14px; padding: 16px; font-size: 15px; line-height: 1.5; color: #D4D4D8">Risk questions that assumed people knew which countries are sanctioned</li>
+          <li style="background: #111114; border: 1px solid #222228; border-radius: 14px; padding: 16px; font-size: 15px; line-height: 1.5; color: #D4D4D8">Long waits after submitting with no timeline or owner</li>
+        </ul>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #8FB0FF">MY APPROACH</span>
+        <h2 style="margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.06; font-weight: 700; letter-spacing: -0.03em">Move effort to where momentum is</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #A1A1AA">The new order keeps every check the bank needs. It moves effort to where the customer already has momentum, starts the slowest steps earlier, and fills the wait with clear information.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px">
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Friction placement</span>
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Goal gradient</span>
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Choice overload</span>
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Defaults</span>
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Plain disclosure</span>
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Implementation intentions</span>
+          <span style="font-size: 14px; color: #FFFFFF; background: #1D4ED8; border-radius: 10px; padding: 9px 14px">Peak-end rule</span>
+        </div>
+        <div style="background: #0A1430; border: 1px solid #1B2A4E; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+          <strong style="font-size: 16px">Mobile first</strong>
+          <span style="font-size: 15px; line-height: 1.7; color: #C4C4CC">Many owners try on a phone first, and identity checks already happen on one. Every step is designed for both mobile and desktop, with the same content on each.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key decisions -->
+  <section style="background: #F4F3EF; color: #0A0A0B">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-direction: column; gap: 18px; max-width: 820px">
+        <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #1D4ED8">KEY DECISIONS</span>
+        <h2 style="margin: 0; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em">Ask less, <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #1D4ED8">earlier</span></h2>
+      </div>
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+        <li style="background: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1; color: #1D4ED8">01</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 600">Account first, everything else later</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #52525B">Start with an email, a mobile number and one code. Then the trade licence upload, which fills most company fields. Stakeholder details move to the People step.</p>
+        </li>
+        <li style="background: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1; color: #1D4ED8">02</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 600">Countries, not sanctions</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #52525B">Instead of asking whether the business is in a sanctioned country, customers add the countries they deal with. The bank screens the list, and follow-ups appear only for a flagged country.</p>
+        </li>
+        <li style="background: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1; color: #1D4ED8">03</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 600">One honest measure of progress</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #52525B">The old hub showed “0/5 sections” beside a 75% bar. Now there’s one number counted from real work, plus a recommended next step and the time each section takes.</p>
+        </li>
+        <li style="background: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1; color: #1D4ED8">04</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 600">Start the slowest step first</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #52525B">Waiting on other owners to verify is the longest delay. ID check links now go out the moment the list is confirmed, with status per person and a one-tap resend.</p>
+        </li>
+        <li style="background: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1; color: #1D4ED8">05</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 600">Two packages, not five</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #52525B">Packages are recommended from the turnover answers already given, with the full comparison one tap away. Nothing is preselected.</p>
+        </li>
+        <li style="background: #FFFFFF; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1; color: #1D4ED8">06</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 600">A wait that feels looked after</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #52525B">A tracker with owners, expected times and a clear “1 thing needs you” state. Requests come with a reason and a date, and customers book their own office visit.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Closer look -->
+  <section style="background: #FFFFFF; color: #0A0A0B">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 56px; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 24px">
+        <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #1D4ED8">CLOSER LOOK</span>
+        <h2 style="margin: 0; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em">The customer gives facts. <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #1D4ED8">The bank decides.</span></h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #52525B">Most business owners don't know which countries are under sanctions, and the lists change. Asking them to judge makes a wrong answer easy, and not their fault.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #52525B">The redesign asks where the business has offices, customers, suppliers and payments, using a searchable country picker. Short help text explains why the bank asks, and that adding a country never ends the application.</p>
+      </div>
+      <div class="pairs" style="grid-template-columns: minmax(0, 1fr); max-width: 900px; width: 100%; margin: 0 auto">
+          <figure class="pair">
+            <div class="stage"><img class="screen" src="assets/dao/d-checks.png" alt="A few questions about the business on desktop" loading="lazy"><img class="phone" src="assets/dao/m-checks.png" alt="A few questions about the business on mobile" loading="lazy"></div>
+            <figcaption><strong>Countries the business deals with</strong><span>Countries, not sanctions lists. The bank does the checking.</span></figcaption>
+          </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Mobile and desktop -->
+  <section style="background: #F4F3EF; color: #0A0A0B">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-end; justify-content: space-between">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px">
+          <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #1D4ED8">MOBILE AND DESKTOP</span>
+          <h2 style="margin: 0; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em">Built mobile first, <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #1D4ED8">ready for desktop</span></h2>
+        </div>
+        <p style="flex: 0 1 460px; margin: 0; font-size: 17px; line-height: 1.7; color: #52525B">Most applicants start on a phone. On desktop the stages move to a side rail and the “why we ask” notes sit beside the form, so the same flow has room to breathe.</p>
+      </div>
+      <div class="pairs">
+        <figure class="pair">
+          <div class="stage"><img class="screen" src="assets/dao/d-upload.png" alt="Upload your trade license on desktop" loading="lazy"><img class="phone" src="assets/dao/m-upload.png" alt="Upload your trade license on mobile" loading="lazy"></div>
+          <figcaption><strong>Trade licence upload</strong><span>One upload fills in most of the company details.</span></figcaption>
+        </figure>
+        <figure class="pair">
+          <div class="stage"><img class="screen" src="assets/dao/d-hub.png" alt="Application hub on desktop" loading="lazy"><img class="phone" src="assets/dao/m-hub.png" alt="Application hub on mobile" loading="lazy"></div>
+          <figcaption><strong>Application hub</strong><span>One measure of progress and a recommended next step.</span></figcaption>
+        </figure>
+        <figure class="pair">
+          <div class="stage"><img class="screen" src="assets/dao/d-people.png" alt="People in the business on desktop" loading="lazy"><img class="phone" src="assets/dao/m-people.png" alt="People in the business on mobile" loading="lazy"></div>
+          <figcaption><strong>People in the business</strong><span>ID check links go out as soon as the list is confirmed.</span></figcaption>
+        </figure>
+        <figure class="pair">
+          <div class="stage"><img class="screen" src="assets/dao/d-tracker.png" alt="Application tracker on desktop" loading="lazy"><img class="phone" src="assets/dao/m-tracker.png" alt="Application tracker on mobile" loading="lazy"></div>
+          <figcaption><strong>After you submit</strong><span>One thing needs you, why, and by when.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcome -->
+  <section style="background: #0A0A0B">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-direction: column; gap: 18px; max-width: 900px">
+        <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #8FB0FF">WHERE IT STANDS</span>
+        <h2 style="margin: 0; font-size: clamp(36px, 5vw, 60px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em">Twelve stages, from first look to <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #8FB0FF">account open</span></h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #A1A1AA">The journey is designed on the bank's design system and linked into clickable prototypes for the applicant and for each invited owner, on mobile and desktop. Next is testing with business owners. These are the measures I'll judge it by:</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0; border-top: 1px solid #26262B">
+        <div style="padding: 36px 28px 0 0; display: flex; flex-direction: column; gap: 10px">
+          <span style="font-size: 17px; font-weight: 600">Starts that reach the hub</span>
+          <span style="font-size: 15px; line-height: 1.65; color: #A1A1AA">Does asking less up front keep people going?</span>
+        </div>
+        <div style="padding: 36px 28px 0 0; display: flex; flex-direction: column; gap: 10px">
+          <span style="font-size: 17px; font-weight: 600">Time to all owners verified</span>
+          <span style="font-size: 15px; line-height: 1.65; color: #A1A1AA">Does sending links early shorten the longest wait?</span>
+        </div>
+        <div style="padding: 36px 28px 0 0; display: flex; flex-direction: column; gap: 10px">
+          <span style="font-size: 17px; font-weight: 600">“Where is my application?” calls</span>
+          <span style="font-size: 15px; line-height: 1.65; color: #A1A1AA">Does the tracker answer the question before it’s asked?</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a href="hrar.html" style="display: block; text-decoration: none; color: inherit; background: #0A1430; border-top: 1px solid #1B2A4E">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+      <span style="display: flex; flex-direction: column; gap: 12px">
+        <span style="font-size: 14px; color: #A9B8DD">Next case study</span>
+        <span style="font-size: clamp(40px, 6vw, 80px); line-height: 1; font-weight: 700; letter-spacing: -0.04em; color: #FFFFFF">HRAR <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #8FB0FF">Platform</span></span>
+      </span>
+      <span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; color: #0A0A0B; display: flex; align-items: center; justify-content: center">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </span>
+    </div>
+  </a>
+</div>
+</body>
+</html>
